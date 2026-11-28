@@ -1,2 +1,2 @@
-# teamrobellion.github.io
+# robellion.github.io
 Official website of ROBELLION – FIRST LEGO League Robotics Team, Est. 2025
